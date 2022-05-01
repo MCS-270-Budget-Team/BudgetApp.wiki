@@ -1,4 +1,4 @@
-# Functionalities
+## Introduction
 
 <aside>
 💡 Within the scope of our application, users can customize their personal avatar; set up earning goals, and financial habits; document their expenses and paychecks, and add weekly/monthly/quarterly recurrence bills. BudgetApp also has a recommendation system for monthly expenses based on users’ preferred expense distribution and the total amount of money.
