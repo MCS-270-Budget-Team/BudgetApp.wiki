@@ -6,8 +6,8 @@ The main idea of our project is to use gamification to help users regulate finan
 ## Avatar Upgrade
 Currently, the avatar image is a reward as customizing option when the user level up. To increase the playability, we are thinking of adding evolution progress which associates the user’s financial status with the avatar image, similar to the Pokemon or Tamagotchi game.
 
-## Authorization/Authentication
-We do not support encryption or authentication, but it is important to protect user’s privacy. It involves database encryption, and android system permission(access fingerprint for example).
+## Authorization/Authentication and Database Management
+We do not support encryption or authentication, but it is important to protect users’ privacy. It involves database encryption, and android system permission(access fingerprint for example). Furthermore, our app keeps accessing the database during activity, which will cause a leak.  The solution is to access the database limited time and take a snapshot of data needed.
 
 ## Audios
 Add audios when the user clicks buttons, leveling up, trophy unlocked, etc.
